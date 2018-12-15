@@ -54,3 +54,14 @@ TODO: The sign of the input is flipped.
 #### Word: OP_LESSTHAN '<'
 #### Word: OP_GREATERTHAN '>'
 #### Word: OP_EQUAL '='
+
+### Memory (ROM)
+#### Word: OP_PARAM
+* Opcode(ASCII): 'p'
+* Input: in
+* Output: out
+inのアドレスからパラメータを読み出してoutに出力。
+
+### Memory (RAM)
+#### Word: OP_PEEK
+#### Word: OP_POKE
