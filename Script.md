@@ -9,6 +9,30 @@
 
 The number in the word name (0-16) is pushed onto the stack.
 
+### Flow control
+
+#### Word: OP_JMP 'J'
+#### Word: OP_JZ 'Z'
+#### Word: OP_JNZ 'N'
+#### Word: OP_RETURN 'R'
+
+### Stack
+
+#### Word: OP_DUP '$'
+#### Word: OP_TUCK 'T'
+#### Word: OP_2DUP 'D'
+#### Word: OP_3DUP 'C'
+#### Word: OP_DROP '%'
+#### Word: OP_SWAP '\\'
+#### Word: OP_ROT '@'
+#### Word: OP_PICK 'O'
+
+### Bitwise logic
+
+#### Word: OP_AND '&'
+#### Word: OP_OR '|'
+#### Word: OP_NOT '~'
+
 ### Arithmetic
 
 #### Word: OP_ADD, SUB, MUL, DIV, MOD
@@ -18,32 +42,15 @@ The number in the word name (0-16) is pushed onto the stack.
 
 a is added to b.
 
-### Others
+#### Word: OP_NEGATE
+* Opcode(ASCII): '_'
+* Input: in
+* Output: out
+TODO: The sign of the input is flipped.
 
-#### Word: OP_NEGATE '_'
-#### Word: OP_AND '&'
-#### Word: OP_OR '|'
-#### Word: OP_ADD_10 'g'
-#### Word: OP_ADD_20 'h'
-#### Word: OP_ADD_30 'i'
-#### Word: OP_ADD_40 'j'
-#### Word: OP_ADD_50 'k'
-#### Word: OP_ADD_60 'l'
-#### Word: OP_ADD_70 'm'
-#### Word: OP_ADD_80 'n'
-#### Word: OP_NOT '~'
+#### Word: OP_ADD_10-80
+* Opcode(ASCII): 'g'-'n'
+
 #### Word: OP_LESSTHAN '<'
 #### Word: OP_GREATERTHAN '>'
 #### Word: OP_EQUAL '='
-#### Word: OP_DUP '$'
-#### Word: OP_TUCK 'T'
-#### Word: OP_2DUP 'D'
-#### Word: OP_3DUP 'C'
-#### Word: OP_DROP '%'
-#### Word: OP_SWAP '\\'
-#### Word: OP_ROT '@'
-#### Word: OP_PICK 'O'
-#### Word: OP_JMP 'J'
-#### Word: OP_JZ 'Z'
-#### Word: OP_JNZ 'N'
-#### Word: OP_RETURN 'R'
